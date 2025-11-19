@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منو و قیمت | رستوران طلایی</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+     <script src="team.js"></script>
+</head>
+<body>
+    <!-- نوار بار بالا -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    رستوران طلایی
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="services.html">خدمات</a></li>
+                    <li><a href="portfolio.html">گالری</a></li>
+                    <li><a href="pricing.html" class="active">منو قیمت</a></li>
+                    <li><a href="team.html">تیم ما</a></li>
+                    <li><a href="blog.html">وبلاگ</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                </ul>
+                
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- هدر صفحه -->
+    <section class="page-header">
+        <div class="container">
+            <h1>منو و قیمت‌ها</h1>
+            <p>آشنایی با غذاهای متنوع و قیمت‌های ما</p>
+        </div>
+    </section>
+
+    <!-- فیلتر منو -->
+    <section class="section menu-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">همه</button>
+                <button class="filter-btn" data-category="iranian">غذاهای ایرانی</button>
+                <button class="filter-btn" data-category="international">غذاهای بین‌المللی</button>
+                <button class="filter-btn" data-category="appetizer">پیش غذا</button>
+                <button class="filter-btn" data-category="dessert">دسر و نوشیدنی</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- منو -->
+    <section class="section menu">
+        <div class="container">
+            <div class="menu-category">
+                <h2 class="category-title">غذاهای ایرانی</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-item iranian">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="کباب برگ">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>کباب برگ ویژه</h3>
+                                <span class="price">185,000 تومان</span>
+                            </div>
+                            <p>کباب برگ با گوشت گوسفندی تازه و ادویه‌های مخصوص، سرو شده با برنج ایرانی و سبزیجات تازه</p>
+                            <div class="menu-item-meta">
+                                <span class="spicy">
+                                    <i class="fas fa-pepper-hot"></i>
+                                    تند
+                                </span>
+                                <span class="popular">
+                                    <i class="fas fa-star"></i>
+                                    پرفروش
+                                </span>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" data-item="کباب برگ ویژه" data-price="185000">
+                                <i class="fas fa-shopping-cart"></i>
+                                افزودن به سبد
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item iranian">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="قیمه نثار">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>قیمه نثار</h3>
+                                <span class="price">120,000 تومان</span>
+                            </div>
+                            <p>خورش قیمه نثار با گوشت گوساله مرغوب، لپه و ادویه‌های مخصوص، سرو شده با برنج ایرانی</p>
+                            <div class="menu-item-meta">
+                                <span class="vegetarian">
+                                    <i class="fas fa-leaf"></i>
+                                    گیاهی
+                                </span>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" data-item="قیمه نثار" data-price="120000">
+                                <i class="fas fa-shopping-cart"></i>
+                                افزودن به سبد
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item iranian">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1598214886806-c87b84b7078b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="چلوکباب کوبیده">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>چلوکباب کوبیده</h3>
+                                <span class="price">165,000 تومان</span>
+                            </div>
+                            <p>کباب کوبیده با گوشت چرخ کرده گوساله و گوسفندی، سرو شده با برنج ایرانی و کره</p>
+                            <div class="menu-item-meta">
+                                <span class="popular">
+                                    <i class="fas fa-star"></i>
+                                    پرفروش
+                                </span>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" data-item="چلوکباب کوبیده" data-price="165000">
+                                <i class="fas fa-shopping-cart"></i>
+                                افزودن به سبد
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-category">
+                <h2 class="category-title">غذاهای بین‌المللی</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-item international">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="پیتزا مخصوص">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>پیتزا مخصوص رستوران</h3>
+                                <span class="price">145,000 تومان</span>
+                            </div>
+                            <p>پیتزا با سس مخصوص، پنیر موزارلا، قارچ، زیتون، فلفل دلمه‌ای و گوشت چرخ کرده</p>
+                            <div class="menu-item-meta">
+                                <span class="popular">
+                                    <i class="fas fa-star"></i>
+                                    پرفروش
+                                </span>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" data-item="پیتزا مخصوص" data-price="145000">
+                                <i class="fas fa-shopping-cart"></i>
+                                افزودن به سبد
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item international">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="همبرگر ویژه">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>همبرگر ویژه</h3>
+                                <span class="price">95,000 تومان</span>
+                            </div>
+                            <p>همبرگر با گوشت گوساله، پنیر چدار، کاهو، گوجه، پیاز و سس مخصوص، سرو شده با سیب زمینی سرخ کرده</p>
+                            <div class="menu-item-meta">
+                                <span class="spicy">
+                                    <i class="fas fa-pepper-hot"></i>
+                                    تند
+                                </span>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" data-item="همبرگر ویژه" data-price="95000">
+                                <i class="fas fa-shopping-cart"></i>
+                                افزودن به سبد
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- سایر دسته‌بندی‌ها به همین صورت اضافه می‌شوند -->
+        </div>
+    </section>
+
+    <!-- سبد خرید -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>سبد خرید شما</h3>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- آیتم‌های سبد خرید اینجا نمایش داده می‌شوند -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>جمع کل:</span>
+                <span id="cart-total">0 تومان</span>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkout-btn">
+                <i class="fas fa-credit-card"></i>
+                تکمیل سفارش
+            </button>
+        </div>
+    </div>
+
+    <!-- دکمه سبد خرید -->
+    <div class="cart-floating-btn" id="cart-floating-btn">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cart-count">0</span>
+    </div>
+
+    <!-- پاورقی -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>رستوران طلایی</h3>
+                    <p>میزبان بهترین لحظات شما با طعم‌های بی‌نظیر</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>لینک‌های سریع</h3>
+                    <ul>
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="services.html">خدمات</a></li>
+                        <li><a href="pricing.html">منو و قیمت</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>تماس با ما</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳</li>
+                        <li><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fas fa-envelope"></i> info@golden-restaurant.ir</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>ساعات کاری</h3>
+                    <ul class="opening-hours">
+                        <li>شنبه تا چهارشنبه: ۱۲:۰۰ - ۲۳:۰۰</li>
+                        <li>پنجشنبه و جمعه: ۱۲:۰۰ - ۰۰:۰۰</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>کلیه حقوق مادی و معنوی این وبسایت متعلق به رستوران طلایی می‌باشد.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گالری | رستوران طلایی</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/css/lightgallery-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+     <script src="team.js"></script>
+</head>
+<body>
+    <!-- نوار بار بالا -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    رستوران طلایی
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="services.html">خدمات</a></li>
+                    <li><a href="portfolio.html" class="active">گالری</a></li>
+                    <li><a href="pricing.html">منو قیمت</a></li>
+                    <li><a href="team.html">تیم ما</a></li>
+                    <li><a href="blog.html">وبلاگ</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                </ul>
+                
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- هدر صفحه -->
+    <section class="page-header">
+        <div class="container">
+            <h1>گالری رستوران طلایی</h1>
+            <p>نمایشی از محیط، غذاها و لحظات به یاد ماندنی</p>
+        </div>
+    </section>
+
+    <!-- فیلتر گالری -->
+    <section class="section gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">همه</button>
+                <button class="filter-btn" data-filter="food">غذاها</button>
+                <button class="filter-btn" data-filter="interior">فضای داخلی</button>
+                <button class="filter-btn" data-filter="events">مراسم‌ها</button>
+                <button class="filter-btn" data-filter="team">تیم آشپزی</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- گالری -->
+    <section class="section gallery">
+        <div class="container">
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- غذاها -->
+                <div class="gallery-item food" data-src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1080&q=80">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="پیتزا مخصوص">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>پیتزا مخصوص</h3>
+                            <p>پیتزا با سس مخصوص و ترکیبی از بهترین مواد</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item food" data-src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="کباب برگ">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>کباب برگ ویژه</h3>
+                            <p>کباب برگ با گوشت گوسفندی تازه</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- فضای داخلی -->
+                <div class="gallery-item interior" data-src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="سالن اصلی">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>سالن اصلی</h3>
+                            <p>محیطی دنج و رمانتیک برای مهمانی‌های خانوادگی</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item interior" data-src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="سالن VIP">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>سالن VIP</h3>
+                            <p>فضای خصوصی برای مراسم‌های خاص</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- مراسم‌ها -->
+                <div class="gallery-item events" data-src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="جشن تولد">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>جشن تولد</h3>
+                            <p>برگزاری جشن تولد در محیطی شاد و به یاد ماندنی</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item events" data-src="https://images.unsplash.com/photo-1549451371-64aa98a6f660?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1549451371-64aa98a6f660?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="مراسم شرکتی">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>مراسم شرکتی</h3>
+                            <p>میزبان جلسات و مراسم‌های شرکتی</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                                <!-- تیم آشپزی -->
+                <div class="gallery-item team" data-src="https://images.unsplash.com/photo-1584990347449-a5d0b4c4eb4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1584990347449-a5d0b4c4eb4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="تیم آشپزی">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>تیم حرفه‌ای</h3>
+                            <p>آشپزهای متخصص و با تجربه</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item team" data-src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="آماده‌سازی غذا">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>آماده‌سازی غذا</h3>
+                            <p>تهیه غذا با بهترین مواد اولیه</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- غذاهای بیشتر -->
+                <div class="gallery-item food" data-src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="قیمه نثار">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>قیمه نثار</h3>
+                            <p>غذای اصیل ایرانی با طعمی بی‌نظیر</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item food" data-src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="سالاد فصل">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>سالاد مخصوص</h3>
+                            <p>ترکیبی تازه از سبزیجات فصل</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- فضای داخلی بیشتر -->
+                <div class="gallery-item interior" data-src="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="دکوراسیون">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>دکوراسیون مدرن</h3>
+                            <p>طراحی داخلی شیک و مدرن</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item interior" data-src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="فضای بیرونی">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>تراس رستوران</h3>
+                            <p>فضای باز با منظره‌ای زیبا</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn btn-primary" id="load-more">بارگذاری بیشتر</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ویدیوها -->
+    <section class="section videos">
+        <div class="container">
+            <h2 class="section-title">ویدیوهای رستوران</h2>
+            <div class="video-grid">
+                <div class="">
+                    <div class="video-wrapper">
+                        <video poster="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" controls>
+                            <source src="#" type="video/mp4">
+                            مرورگر شما از تگ ویدیو پشتیبانی نمی‌کند.
+                        </video>
+                        <div class="video-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>تور رستوران طلایی</h3>
+                </div>
+                
+                <div class="">
+                    <div class="video-wrapper">
+                        <video poster="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" controls>
+                            <source src="#" type="video/mp4">
+                            مرورگر شما از تگ ویدیو پشتیبانی نمی‌کند.
+                        </video>
+                        <div class="video-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>پشت صحنه آشپزخانه</h3>
+                </div>
+                
+                <div class="">
+                    <div class="video-wrapper">
+                        <video poster="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" controls>
+                            <source src="#" type="video/mp4">
+                            مرورگر شما از تگ ویدیو پشتیبانی نمی‌کند.
+                        </video>
+                        <div class="video-overlay">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <h3>مراسم ویژه</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- پاورقی -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>رستوران طلایی</h3>
+                    <p>میزبان بهترین لحظات شما با طعم‌های بی‌نظیر</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>لینک‌های سریع</h3>
+                    <ul>
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="services.html">خدمات</a></li>
+                        <li><a href="pricing.html">منو و قیمت</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>تماس با ما</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳</li>
+                        <li><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fas fa-envelope"></i> info@golden-restaurant.ir</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>ساعات کاری</h3>
+                    <ul class="opening-hours">
+                        <li>شنبه تا چهارشنبه: ۱۲:۰۰ - ۲۳:۰۰</li>
+                        <li>پنجشنبه و جمعه: ۱۲:۰۰ - ۰۰:۰۰</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>کلیه حقوق مادی و معنوی این وبسایت متعلق به رستوران طلایی می‌باشد.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/lightgallery.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

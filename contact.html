@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تماس با ما | رستوران طلایی</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+     <script src="team.js"></script>
+</head>
+<body>
+    <!-- نوار بار بالا -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    رستوران طلایی
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html">خانه</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="services.html">خدمات</a></li>
+                    <li><a href="portfolio.html">گالری</a></li>
+                    <li><a href="pricing.html">منو قیمت</a></li>
+                    <li><a href="team.html">تیم ما</a></li>
+                    <li><a href="blog.html">وبلاگ</a></li>
+                    <li><a href="contact.html" class="active">تماس با ما</a></li>
+                </ul>
+                
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- هدر صفحه -->
+    <section class="page-header">
+        <div class="container">
+            <h1>تماس با رستوران طلایی</h1>
+            <p>ما مشتاقانه منتظر شنیدن نظرات و پیشنهادات شما هستیم</p>
+        </div>
+    </section>
+
+    <!-- اطلاعات تماس -->
+    <section class="section contact-info">
+        <div class="container">
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>آدرس رستوران</h3>
+                    <p>تهران، خیابان ولیعصر، نبش کوچه فلان، پلاک ۱۲۳</p>
+                    <a href="#" class="contact-link">نمایش در نقشه</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>تلفن تماس</h3>
+                    <p>۰۲۱-۱۲۳۴۵۶۷۸</p>
+                    <p>۰۹۱۲-۱۲۳۴۵۶۷</p>
+                    <a href="tel:+982112345678" class="contact-link">تماس تلفنی</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>ایمیل</h3>
+                    <p>info@golden-restaurant.ir</p>
+                    <p>support@golden-restaurant.ir</p>
+                    <a href="mailto:info@golden-restaurant.ir" class="contact-link">ارسال ایمیل</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>ساعات کاری</h3>
+                    <p>شنبه تا چهارشنبه: ۱۲:۰۰ - ۲۳:۰۰</p>
+                    <p>پنجشنبه و جمعه: ۱۲:۰۰ - ۰۰:۰۰</p>
+                    <a href="#" class="contact-link">رزرو میز</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فرم تماس و نقشه -->
+    <section class="section contact-form-map">
+        <div class="container">
+            <div class="contact-content">
+                <!-- فرم تماس -->
+                <div class="contact-form-section">
+                    <h2>پیام به ما</h2>
+                    <p>نظرات، پیشنهادات و سوالات خود را با ما در میان بگذارید</p>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">نام کامل *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">ایمیل *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">شماره تماس</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">موضوع *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">انتخاب موضوع</option>
+                                <option value="reservation">رزرو میز</option>
+                                <option value="catering">پذیرایی شرکتی</option>
+                                <option value="complaint">انتقادات و پیشنهادات</option>
+                                <option value="partnership">همکاری</option>
+                                <option value="other">سایر</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">پیام شما *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            ارسال پیام
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- نقشه -->
+                <div class="map-section">
+                    <h2>موقعیت ما روی نقشه</h2>
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <p>نقشه گوگل در اینجا نمایش داده می‌شود</p>
+                            <a href="#" class="btn btn-secondary">مشاهده در Google Maps</a>
+                        </div>
+                    </div>
+                    
+                    <div class="location-details">
+                        <h3>دسترسی‌ها</h3>
+                        <ul>
+                            <li>
+                                <i class="fas fa-subway"></i>
+                                <span>ایستگاه مترو: ولیعصر (خط ۱)</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-bus"></i>
+                                <span>ایستگاه BRT: میدان ولیعصر</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-parking"></i>
+                                <span>پارکینگ اختصاصی: دارد</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- سوالات متداول -->
+    <section class="section faq">
+        <div class="container">
+            <h2 class="section-title">سوالات متداول</h2>
+            <div class="faq-items">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>چگونه می‌توانم میز رزرو کنم؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>برای رزرو میز می‌توانید از طریق تلفن با شماره ۰۲۱-۱۲۳۴۵۶۷۸ تماس بگیرید یا از طریق فرم تماس در همین صفحه درخواست خود را ارسال کنید. همچنین می‌توانید از طریق پیامرسان‌های واتساپ و تلگرام نیز اقدام به رزرو نمایید.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>آیا امکان پیک رایگان وجود دارد؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>بله، برای سفارش‌های بالای ۱۵۰,۰۰۰ تومان در محدوده مرکز شهر، پیک رایگان ارائه می‌شود. برای مناطق دیگر نیز با توجه به مسافت، هزینه پیک محاسبه می‌شود.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>آیا برای مراسم‌های خاص فضای خصوصی دارید؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>بله، رستوران طلایی دارای سالن VIP با ظرفیت ۲۰ تا ۵۰ نفر است که برای مراسم‌های خصوصی، جشن‌ها و جلسات کاری قابل رزرو می‌باشد.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>آیا امکان پرداخت آنلاین وجود دارد؟</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>بله، ما امکان پرداخت آنلاین از طریق درگاه‌های بانکی معتبر را فراهم کرده‌ایم. همچنین می‌توانید به صورت نقدی یا با کارت‌خوان نیز پرداخت نمایید.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- پاورقی -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>رستوران طلایی</h3>
+                    <p>میزبان بهترین لحظات شما با طعم‌های بی‌نظیر</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>لینک‌های سریع</h3>
+                    <ul>
+                        <li><a href="index.html">خانه</a></li>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="services.html">خدمات</a></li>
+                        <li><a href="pricing.html">منو و قیمت</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>تماس با ما</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر، پلاک ۱۲۳</li>
+                        <li><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fas fa-envelope"></i> info@golden-restaurant.ir</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>ساعات کاری</h3>
+                    <ul class="opening-hours">
+                        <li>شنبه تا چهارشنبه: ۱۲:۰۰ - ۲۳:۰۰</li>
+                        <li>پنجشنبه و جمعه: ۱۲:۰۰ - ۰۰:۰۰</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>کلیه حقوق مادی و معنوی این وبسایت متعلق به رستوران طلایی می‌باشد.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

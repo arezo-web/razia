@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گالری - رستوران طعم بهشت</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+     <script src="team.js"></script>
+    <style>
+        .gallery-slider {
+            height: 700px;
+            margin: 3rem 0;
+        }
+
+        .gallery-slide {
+            position: relative;
+            height: 100%;
+        }
+
+        .gallery-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .slide-caption {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .slide-caption h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- اسلایدر گالری -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">گالری تصاویر</h2>
+            <div class="slider-container" id="gallery-slider" style="height: 700px;">
+                <div class="slide active">
+                    <div class="gallery-slide">
+                        <img src="https://source.unsplash.com/random/1200x800/?restaurant-interior" alt="سالن اصلی">
+                        <div class="slide-caption">
+                            <h3>سالن اصلی</h3>
+                            <p>فضای دنج و رمانتیک با طراحی مدرن ایرانی</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="gallery-slide">
+                        <img src="https://source.unsplash.com/random/1200x800/?vip-room" alt="اتاق وی‌آی‌پی">
+                        <div class="slide-caption">
+                            <h3>اتاق وی‌آی‌پی</h3>
+                            <p>فضای خصوصی و لوکس برای مراسم‌های خاص</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="gallery-slide">
+                        <img src="https://source.unsplash.com/random/1200x800/?terrace" alt="تراس">
+                        <div class="slide-caption">
+                            <h3>تراس</h3>
+                            <p>فضای باز با منظره شهر و محیطی دلنشین</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="gallery-slide">
+                        <img src="https://source.unsplash.com/random/1200x800/?garden-restaurant" alt="باغ">
+                        <div class="slide-caption">
+                            <h3>باغ</h3>
+                            <p>محیطی سرسبز و آرامش‌بخش با آبنما</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-arrow prev">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                <div class="slider-arrow next">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+                
+                <div class="slider-nav">
+                    <div class="slider-dot active"></div>
+                    <div class="slider-dot"></div>
+                    <div class="slider-dot"></div>
+                    <div class="slider-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="slider.js"></script>
+</body>
+</html>

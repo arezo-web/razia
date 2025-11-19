@@ -1,0 +1,489 @@
+/* استایل‌های مخصوص صفحه تیم */
+.page-header {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 150px 0 100px;
+    margin-top: 70px;
+}
+
+.page-header h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: fadeInUp 1s ease;
+}
+
+.page-header p {
+    font-size: 20px;
+    animation: fadeInUp 1s ease 0.2s both;
+}
+
+/* تیم مدیریت */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+}
+
+.team-member {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: var(--transition);
+    display: flex;
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.member-image {
+    position: relative;
+    width: 150px;
+    overflow: hidden;
+}
+
+.member-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.team-member:hover .member-image img {
+    transform: scale(1.1);
+}
+
+.member-social {
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    transform: translateY(20px);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.team-member:hover .member-social {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.member-social a {
+    width: 35px;
+    height: 35px;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.member-social a:hover {
+    background: var(--secondary-color);
+    transform: translateY(-3px);
+}
+
+.member-info {
+    flex: 1;
+    padding: 30px;
+}
+
+.member-info h3 {
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+    font-size: 22px;
+}
+
+.position {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.member-info p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.member-stats {
+    display: flex;
+    gap: 20px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.number {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+}
+
+/* تیم آشپزی */
+.cooking-team {
+    background: #f8f9fa;
+}
+
+.chefs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.chef-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: var(--transition);
+}
+
+.chef-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.chef-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.chef-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.chef-card:hover .chef-image img {
+    transform: scale(1.1);
+}
+
+.chef-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: var(--primary-color);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.chef-info {
+    padding: 25px;
+}
+
+.chef-info h3 {
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.specialty {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: block;
+    font-size: 14px;
+}
+
+.chef-info p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.chef-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.skill {
+    background: rgba(193, 154, 91, 0.1);
+    color: var(--primary-color);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.chef-experience {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.chef-experience i {
+    color: var(--primary-color);
+}
+
+/* تیم خدمات */
+.service-staff-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.staff-member {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.staff-member::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--primary-color);
+    transform: scaleX(0);
+    transition: var(--transition);
+}
+
+.staff-member:hover::before {
+    transform: scaleX(1);
+}
+
+.staff-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.staff-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--primary-color), #d4af37);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    color: white;
+    font-size: 32px;
+}
+
+.staff-member h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.staff-member p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.staff-count {
+    background: rgba(193, 154, 91, 0.1);
+    color: var(--primary-color);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* استخدام */
+.hiring {
+    background: linear-gradient(135deg, var(--secondary-color), #34495e);
+    color: white;
+}
+
+.hiring-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.hiring-text {
+    flex: 1;
+}
+
+.hiring-text h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hiring-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.hiring-benefits {
+    margin-bottom: 30px;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    padding: 12px 0;
+}
+
+.benefit i {
+    color: var(--primary-color);
+    font-size: 20px;
+    width: 30px;
+}
+
+.benefit span {
+    font-size: 16px;
+}
+
+.hiring-image {
+    flex: 1;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.hiring-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: var(--transition);
+}
+
+.hiring-image:hover img {
+    transform: scale(1.05);
+}
+
+/* انیمیشن‌ها */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.team-member,
+.chef-card,
+.staff-member {
+    animation: fadeInUp 0.6s ease;
+}
+
+/* رسپانسیو */
+@media (max-width: 992px) {
+    .team-member {
+        flex-direction: column;
+    }
+    
+    .member-image {
+        width: 100%;
+        height: 200px;
+    }
+    
+    .hiring-content {
+        flex-direction: column;
+    }
+    
+    .hiring-text h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 120px 0 80px;
+    }
+    
+    .page-header h1 {
+        font-size: 36px;
+    }
+    
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .chefs-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-staff-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .member-info {
+        padding: 25px 20px;
+    }
+    
+    .chef-info {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .service-staff-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .member-stats {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .staff-member {
+        padding: 30px 20px;
+    }
+    
+    .hiring-text h2 {
+        font-size: 24px;
+    }
+    
+    .hiring-text p {
+        font-size: 16px;
+    }
+    
+    .chef-skills {
+        justify-content: center;
+    }
+    
+    .member-social {
+        bottom: 10px;
+    }
+}
